@@ -1,0 +1,9 @@
+.env
+README_local.md
+to_transcribe.txt
+transcription/
+knowledge_base/
+__pycache__/
+*.py[cod]
+._*
+.DS_Store
